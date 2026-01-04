@@ -1,20 +1,205 @@
+<?php
+// Configuration
+$page_title = "Digital National ID Philippines: Complete Download & Registration Guide 2025";
+$page_description = "Complete guide to the Digital National ID in the Philippines. Learn how to download, use, and verify your PhilSys ID through the eGovPH app or official website.";
+$current_year = date('Y');
+
+// Meta and Header Information
+$meta_robots = "index, follow";
+$gtm_id = "GTM-MB2KRCV6";
+
+// Contact Information
+$contact_info = [
+    'hotline' => '1388',
+    'email' => 'info@philsys.gov.ph',
+    'facebook' => 'facebook.com/PSAPhilSysOfficial',
+    'website' => 'philsys.gov.ph'
+];
+
+// Benefits Data
+$benefits = [
+    [
+        'icon' => '🚀',
+        'title' => 'Fast Access',
+        'description' => 'Get your ID immediately after registration. No more waiting for months for the physical card to arrive by mail.'
+    ],
+    [
+        'icon' => '📱',
+        'title' => 'Always With You',
+        'description' => 'Your ID lives on your phone. You can never forget it at home or lose it when you need it most.'
+    ],
+    [
+        'icon' => '🔒',
+        'title' => 'Secure Backup',
+        'description' => 'If you lose your physical card, your digital version still works. You always have proof of identity.'
+    ],
+    [
+        'icon' => '✅',
+        'title' => 'Works Everywhere',
+        'description' => 'Use it for banking, government services, job applications, airport checks, and online verification.'
+    ]
+];
+
+// Required Documents
+$required_docs = [
+    'Philippine passport from DFA',
+    'UMID card from GSIS',
+    'PSA birth certificate plus one government ID with photo and signature',
+    'Any valid government-issued ID with photo'
+];
+
+// Website Download Steps
+$website_steps = [
+    'Open your web browser and visit <strong>national-id.gov.ph</strong>',
+    'Click "Proceed" to give consent for PSA to verify your identity',
+    'Enter your first name, middle name, last name, and date of birth',
+    'Click "Continue" and follow the instructions',
+    'Take a live selfie for face verification (remove glasses or hats, but hijabs are allowed)',
+    'Position yourself in the center of the camera frame',
+    'Once verified, click "View National ID" to see your digital ID',
+    'Download it by clicking "Download Digital ID"'
+];
+
+// App Download Steps
+$app_steps = [
+    'Download the eGovPH app from Google Play Store or Apple App Store',
+    'Open the app and create an account or log in',
+    'Complete the verification process with your personal details',
+    'Navigate to the National ID section in the app',
+    'Follow the prompts to verify your identity',
+    'Your digital ID will appear in your wallet',
+    'You can access it offline once downloaded'
+];
+
+// Registration Steps
+$registration_steps = [
+    'Pre-register online at <strong>register.philsys.gov.ph</strong> (optional but recommended)',
+    'Visit any PhilSys registration center (PSA offices, LGU offices, malls like SM, or mobile units)',
+    'Bring your valid ID or supporting documents',
+    'Complete demographic information (name, address, date of birth, etc.)',
+    'Provide biometric data (fingerprints, iris scan, and photo)',
+    'Receive your Transaction Reference Number (TRN) on a slip',
+    'Keep this slip safe - you need it to track your ID'
+];
+
+// Usage Categories
+$usage_categories = [
+    'Government Services' => [
+        'SSS applications',
+        'PhilHealth registration',
+        'Pag-IBIG membership',
+        'Passport applications',
+        'Driver\'s license renewal'
+    ],
+    'Banking & Finance' => [
+        'Open bank accounts',
+        'Apply for loans',
+        'GCash verification',
+        'Maya verification',
+        'Remittance services'
+    ],
+    'Online & Other Uses' => [
+        'SIM card registration',
+        'Job applications',
+        'School enrollment',
+        'Hotel check-ins',
+        'Domestic flights'
+    ]
+];
+
+// Verification Steps
+$verification_steps = [
+    'Visit <strong>everify.gov.ph</strong> or <strong>everify.gov.ph/check</strong>',
+    'Scan the QR code on your Digital National ID',
+    'The system will show your information',
+    'Check that the details match your ID'
+];
+
+// Tracking Steps
+$tracking_steps = [
+    'Go to <strong>tracking.phlpost.gov.ph</strong>',
+    'Enter your Transaction Reference Number (TRN)',
+    'Check your card\'s delivery status',
+    'Physical cards typically arrive within 2-4 weeks depending on your location'
+];
+
+// Troubleshooting
+$troubleshooting = [
+    'Verification Failure Message' => [
+        'Check your internet connection is stable',
+        'Wait a few minutes and try again',
+        'Try during non-peak hours (early morning or late evening)',
+        'If it still fails, email <strong>info@philsys.gov.ph</strong> with your details'
+    ],
+    'Cannot Connect to Website' => [
+        'The server might be busy during peak hours',
+        'Try again after one week',
+        'Use the eGovPH app as an alternative'
+    ],
+    'Face Verification Not Working' => [
+        'Make sure you\'re in good lighting',
+        'Remove glasses, hats, or face masks',
+        'Look directly at the camera',
+        'If it keeps failing, visit a PhilSys center for fingerprint or iris scan verification'
+    ]
+];
+
+// FAQ Data
+$faqs = [
+    [
+        'question' => 'Is the Digital National ID free?',
+        'answer' => 'Yes. Getting your Digital National ID is completely free. The entire PhilSys registration is free for all Filipino citizens and resident aliens.'
+    ],
+    [
+        'question' => 'Do I still get a physical card if I have a digital ID?',
+        'answer' => 'Yes. Every registered person will receive a physical card. The digital version doesn\'t replace it - it\'s an additional option for convenience.'
+    ],
+    [
+        'question' => 'Does the Digital National ID expire?',
+        'answer' => 'No. For Filipino citizens, the National ID has no expiration date. It only needs renewal when you update demographic or biometric information.'
+    ],
+    [
+        'question' => 'Can I use my digital ID for international travel?',
+        'answer' => 'No. The National ID cannot replace your passport for international travel. However, it works for domestic flights within the Philippines.'
+    ],
+    [
+        'question' => 'What if I don\'t have a smartphone?',
+        'answer' => 'You can still get the paper format ePhilID from PhilSys registration centers. This has the same validity as the digital and physical versions.'
+    ],
+    [
+        'question' => 'Is my data safe?',
+        'answer' => 'Yes. The PhilSys follows strict data privacy laws. Your information is encrypted and protected. The system uses tokenization to protect your PhilSys Number from being compromised.'
+    ],
+    [
+        'question' => 'Can minors get a Digital National ID?',
+        'answer' => 'Yes. Children aged 1 year and above can register. For ages 1-4, only demographic information and photos are collected. Minors below 18 must be accompanied by a parent or guardian when claiming their ID.'
+    ],
+    [
+        'question' => 'What is the PhilSys Number?',
+        'answer' => 'The PhilSys Number (PSN) is your unique 12-digit identification number. This number stays with you for life and is used for all government and private transactions.'
+    ]
+];
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta name="robots" content="index, follow">
-<meta name="googlebot" content="index, follow">
-<meta name="bingbot" content="index, follow">
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-MB2KRCV6');</script>
-<!-- End Google Tag Manager -->
+    <meta name="robots" content="<?php echo htmlspecialchars($meta_robots); ?>">
+    <meta name="googlebot" content="<?php echo htmlspecialchars($meta_robots); ?>">
+    <meta name="bingbot" content="<?php echo htmlspecialchars($meta_robots); ?>">
+    
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','<?php echo $gtm_id; ?>');</script>
+    <!-- End Google Tag Manager -->
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Complete guide to the Digital National ID in the Philippines. Learn how to download, use, and verify your PhilSys ID through the eGovPH app or official website.">
-    <title>Digital National ID Philippines: Complete Download & Registration Guide 2025</title>
+    <meta name="description" content="<?php echo htmlspecialchars($page_description); ?>">
+    <title><?php echo htmlspecialchars($page_title); ?></title>
+    
     <style>
         * {
             margin: 0;
@@ -311,14 +496,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MB2KRCV6"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=<?php echo $gtm_id; ?>"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
     <div class="container">
         <div class="content-wrapper">
             <header>
                 <h1>Digital National ID Philippines</h1>
-                <p class="subtitle">Your Complete Guide to Download, Register & Use Your PhilSys ID in 2025</p>
+                <p class="subtitle">Your Complete Guide to Download, Register & Use Your PhilSys ID in <?php echo $current_year; ?></p>
             </header>
 
             <div class="content">
@@ -334,25 +520,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <h2>Why You Need a Digital National ID</h2>
                 
                 <div class="benefits-grid">
+                    <?php foreach ($benefits as $benefit): ?>
                     <div class="benefit-card">
-                        <h3>🚀 Fast Access</h3>
-                        <p>Get your ID immediately after registration. No more waiting for months for the physical card to arrive by mail.</p>
+                        <h3><?php echo $benefit['icon']; ?> <?php echo htmlspecialchars($benefit['title']); ?></h3>
+                        <p><?php echo htmlspecialchars($benefit['description']); ?></p>
                     </div>
-
-                    <div class="benefit-card">
-                        <h3>📱 Always With You</h3>
-                        <p>Your ID lives on your phone. You can never forget it at home or lose it when you need it most.</p>
-                    </div>
-
-                    <div class="benefit-card">
-                        <h3>🔒 Secure Backup</h3>
-                        <p>If you lose your physical card, your digital version still works. You always have proof of identity.</p>
-                    </div>
-
-                    <div class="benefit-card">
-                        <h3>✅ Works Everywhere</h3>
-                        <p>Use it for banking, government services, job applications, airport checks, and online verification.</p>
-                    </div>
+                    <?php endforeach; ?>
                 </div>
 
                 <h2>How to Download Your Digital National ID</h2>
@@ -365,26 +538,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <h3>Method 1: Download Through the Website</h3>
                 
                 <ol class="step-list">
-                    <li>Open your web browser and visit <strong>national-id.gov.ph</strong></li>
-                    <li>Click "Proceed" to give consent for PSA to verify your identity</li>
-                    <li>Enter your first name, middle name, last name, and date of birth</li>
-                    <li>Click "Continue" and follow the instructions</li>
-                    <li>Take a live selfie for face verification (remove glasses or hats, but hijabs are allowed)</li>
-                    <li>Position yourself in the center of the camera frame</li>
-                    <li>Once verified, click "View National ID" to see your digital ID</li>
-                    <li>Download it by clicking "Download Digital ID"</li>
+                    <?php foreach ($website_steps as $step): ?>
+                    <li><?php echo $step; ?></li>
+                    <?php endforeach; ?>
                 </ol>
 
                 <h3>Method 2: Download Through eGovPH App</h3>
 
                 <ol class="step-list">
-                    <li>Download the eGovPH app from Google Play Store or Apple App Store</li>
-                    <li>Open the app and create an account or log in</li>
-                    <li>Complete the verification process with your personal details</li>
-                    <li>Navigate to the National ID section in the app</li>
-                    <li>Follow the prompts to verify your identity</li>
-                    <li>Your digital ID will appear in your wallet</li>
-                    <li>You can access it offline once downloaded</li>
+                    <?php foreach ($app_steps as $step): ?>
+                    <li><?php echo $step; ?></li>
+                    <?php endforeach; ?>
                 </ol>
 
                 <div class="success-box">
@@ -404,21 +568,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                 <h3>What Documents You Need</h3>
                 <ul>
-                    <li>Philippine passport from DFA</li>
-                    <li>UMID card from GSIS</li>
-                    <li>PSA birth certificate plus one government ID with photo and signature</li>
-                    <li>Any valid government-issued ID with photo</li>
+                    <?php foreach ($required_docs as $doc): ?>
+                    <li><?php echo htmlspecialchars($doc); ?></li>
+                    <?php endforeach; ?>
                 </ul>
 
                 <h3>Registration Steps</h3>
                 <ol class="step-list">
-                    <li>Pre-register online at <strong>register.philsys.gov.ph</strong> (optional but recommended)</li>
-                    <li>Visit any PhilSys registration center (PSA offices, LGU offices, malls like SM, or mobile units)</li>
-                    <li>Bring your valid ID or supporting documents</li>
-                    <li>Complete demographic information (name, address, date of birth, etc.)</li>
-                    <li>Provide biometric data (fingerprints, iris scan, and photo)</li>
-                    <li>Receive your Transaction Reference Number (TRN) on a slip</li>
-                    <li>Keep this slip safe - you need it to track your ID</li>
+                    <?php foreach ($registration_steps as $step): ?>
+                    <li><?php echo $step; ?></li>
+                    <?php endforeach; ?>
                 </ol>
 
                 <div class="warning-box">
@@ -428,38 +587,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <h2>Where You Can Use Your Digital National ID</h2>
 
                 <div class="benefits-grid">
+                    <?php foreach ($usage_categories as $category => $uses): ?>
                     <div class="benefit-card">
-                        <h3>Government Services</h3>
+                        <h3><?php echo htmlspecialchars($category); ?></h3>
                         <ul>
-                            <li>SSS applications</li>
-                            <li>PhilHealth registration</li>
-                            <li>Pag-IBIG membership</li>
-                            <li>Passport applications</li>
-                            <li>Driver's license renewal</li>
+                            <?php foreach ($uses as $use): ?>
+                            <li><?php echo htmlspecialchars($use); ?></li>
+                            <?php endforeach; ?>
                         </ul>
                     </div>
-
-                    <div class="benefit-card">
-                        <h3>Banking & Finance</h3>
-                        <ul>
-                            <li>Open bank accounts</li>
-                            <li>Apply for loans</li>
-                            <li>GCash verification</li>
-                            <li>Maya verification</li>
-                            <li>Remittance services</li>
-                        </ul>
-                    </div>
-
-                    <div class="benefit-card">
-                        <h3>Online & Other Uses</h3>
-                        <ul>
-                            <li>SIM card registration</li>
-                            <li>Job applications</li>
-                            <li>School enrollment</li>
-                            <li>Hotel check-ins</li>
-                            <li>Domestic flights</li>
-                        </ul>
-                    </div>
+                    <?php endforeach; ?>
                 </div>
 
                 <h2>How to Verify Your Digital National ID</h2>
@@ -467,10 +604,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p>To check if your digital ID is real and valid, use the National ID eVerify system:</p>
 
                 <ol class="step-list">
-                    <li>Visit <strong>everify.gov.ph</strong> or <strong>everify.gov.ph/check</strong></li>
-                    <li>Scan the QR code on your Digital National ID</li>
-                    <li>The system will show your information</li>
-                    <li>Check that the details match your ID</li>
+                    <?php foreach ($verification_steps as $step): ?>
+                    <li><?php echo $step; ?></li>
+                    <?php endforeach; ?>
                 </ol>
 
                 <p>This verification works for all ID formats - physical card, ePhilID paper format, and digital ID. Government offices and private companies can use this system to confirm your identity.</p>
@@ -480,10 +616,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p>Even after getting your digital ID, you will still receive a physical card. Here's how to track it:</p>
 
                 <ol class="step-list">
-                    <li>Go to <strong>tracking.phlpost.gov.ph</strong></li>
-                    <li>Enter your Transaction Reference Number (TRN)</li>
-                    <li>Check your card's delivery status</li>
-                    <li>Physical cards typically arrive within 2-4 weeks depending on your location</li>
+                    <?php foreach ($tracking_steps as $step): ?>
+                    <li><?php echo $step; ?></li>
+                    <?php endforeach; ?>
                 </ol>
 
                 <h2>How to Update Your Information</h2>
@@ -515,71 +650,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                 <h2>Troubleshooting Common Issues</h2>
 
-                <h3>Verification Failure Message</h3>
+                <?php foreach ($troubleshooting as $issue => $solutions): ?>
+                <h3><?php echo htmlspecialchars($issue); ?></h3>
                 <ul>
-                    <li>Check your internet connection is stable</li>
-                    <li>Wait a few minutes and try again</li>
-                    <li>Try during non-peak hours (early morning or late evening)</li>
-                    <li>If it still fails, email <strong>info@philsys.gov.ph</strong> with your details</li>
+                    <?php foreach ($solutions as $solution): ?>
+                    <li><?php echo $solution; ?></li>
+                    <?php endforeach; ?>
                 </ul>
-
-                <h3>Cannot Connect to Website</h3>
-                <ul>
-                    <li>The server might be busy during peak hours</li>
-                    <li>Try again after one week</li>
-                    <li>Use the eGovPH app as an alternative</li>
-                </ul>
-
-                <h3>Face Verification Not Working</h3>
-                <ul>
-                    <li>Make sure you're in good lighting</li>
-                    <li>Remove glasses, hats, or face masks</li>
-                    <li>Look directly at the camera</li>
-                    <li>If it keeps failing, visit a PhilSys center for fingerprint or iris scan verification</li>
-                </ul>
+                <?php endforeach; ?>
 
                 <div class="faq-section">
                     <h2>Frequently Asked Questions</h2>
 
+                    <?php foreach ($faqs as $faq): ?>
                     <div class="faq-item">
-                        <div class="faq-question">Is the Digital National ID free?</div>
-                        <div class="faq-answer">Yes. Getting your Digital National ID is completely free. The entire PhilSys registration is free for all Filipino citizens and resident aliens.</div>
+                        <div class="faq-question"><?php echo htmlspecialchars($faq['question']); ?></div>
+                        <div class="faq-answer"><?php echo htmlspecialchars($faq['answer']); ?></div>
                     </div>
-
-                    <div class="faq-item">
-                        <div class="faq-question">Do I still get a physical card if I have a digital ID?</div>
-                        <div class="faq-answer">Yes. Every registered person will receive a physical card. The digital version doesn't replace it - it's an additional option for convenience.</div>
-                    </div>
-
-                    <div class="faq-item">
-                        <div class="faq-question">Does the Digital National ID expire?</div>
-                        <div class="faq-answer">No. For Filipino citizens, the National ID has no expiration date. It only needs renewal when you update demographic or biometric information.</div>
-                    </div>
-
-                    <div class="faq-item">
-                        <div class="faq-question">Can I use my digital ID for international travel?</div>
-                        <div class="faq-answer">No. The National ID cannot replace your passport for international travel. However, it works for domestic flights within the Philippines.</div>
-                    </div>
-
-                    <div class="faq-item">
-                        <div class="faq-question">What if I don't have a smartphone?</div>
-                        <div class="faq-answer">You can still get the paper format ePhilID from PhilSys registration centers. This has the same validity as the digital and physical versions.</div>
-                    </div>
-
-                    <div class="faq-item">
-                        <div class="faq-question">Is my data safe?</div>
-                        <div class="faq-answer">Yes. The PhilSys follows strict data privacy laws. Your information is encrypted and protected. The system uses tokenization to protect your PhilSys Number from being compromised.</div>
-                    </div>
-
-                    <div class="faq-item">
-                        <div class="faq-question">Can minors get a Digital National ID?</div>
-                        <div class="faq-answer">Yes. Children aged 1 year and above can register. For ages 1-4, only demographic information and photos are collected. Minors below 18 must be accompanied by a parent or guardian when claiming their ID.</div>
-                    </div>
-
-                    <div class="faq-item">
-                        <div class="faq-question">What is the PhilSys Number?</div>
-                        <div class="faq-answer">The PhilSys Number (PSN) is your unique 12-digit identification number. This number stays with you for life and is used for all government and private transactions.</div>
-                    </div>
+                    <?php endforeach; ?>
                 </div>
 
                 <h2>Take Action Now</h2>
@@ -597,10 +685,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="info-card">
                     <p><strong>Contact PhilSys Support:</strong></p>
                     <ul>
-                        <li><strong>Hotline:</strong> 1388</li>
-                        <li><strong>Email:</strong> info@philsys.gov.ph</li>
-                        <li><strong>Facebook:</strong> facebook.com/PSAPhilSysOfficial</li>
-                        <li><strong>Website:</strong> philsys.gov.ph</li>
+                        <li><strong>Hotline:</strong> <?php echo htmlspecialchars($contact_info['hotline']); ?></li>
+                        <li><strong>Email:</strong> <?php echo htmlspecialchars($contact_info['email']); ?></li>
+                        <li><strong>Facebook:</strong> <?php echo htmlspecialchars($contact_info['facebook']); ?></li>
+                        <li><strong>Website:</strong> <?php echo htmlspecialchars($contact_info['website']); ?></li>
                     </ul>
                 </div>
 
@@ -614,7 +702,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
 
             <footer>
-                <p>&copy; 2025 Digital National ID Guide Philippines | For Educational Purposes</p>
+                <p>&copy; <?php echo $current_year; ?> Digital National ID Guide Philippines | For Educational Purposes</p>
                 <p>This guide is not affiliated with PSA or the Philippine government</p>
             </footer>
         </div>
